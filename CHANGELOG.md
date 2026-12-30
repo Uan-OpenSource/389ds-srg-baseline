@@ -28,5 +28,5 @@ Server, and none have been independently reviewed.
 - Project docs: README, CONTRIBUTING, ROADMAP, SECURITY, CODE_OF_CONDUCT, and
   GitHub issue/PR templates.
 
-[Unreleased]: https://github.com/Hexaxia-Labs/389ds-srg-baseline/compare/v0.1.0-alpha...HEAD
-[0.1.0-alpha]: https://github.com/Hexaxia-Labs/389ds-srg-baseline/releases/tag/v0.1.0-alpha
+[Unreleased]: https://github.com/Uan-OpenSource/389ds-srg-baseline/compare/v0.1.0-alpha...HEAD
+[0.1.0-alpha]: https://github.com/Uan-OpenSource/389ds-srg-baseline/releases/tag/v0.1.0-alpha

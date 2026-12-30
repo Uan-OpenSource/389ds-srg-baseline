@@ -6,7 +6,8 @@ title: About
 
 389DS SRG Baseline is built and maintained by Aaron Lamb at
 [Hexaxia Technologies](https://www.hexaxia.tech), and released as open source
-through the [Hexaxia Labs](https://github.com/Hexaxia-Labs) GitHub organization.
+through [Uan Software](https://uansoftware.com) on the
+[Uan Open Source](https://github.com/Uan-OpenSource) GitHub organization.
 
 It began as internal hardening work for directory infrastructure and grew into a
 public, reusable baseline. It is **alpha / draft** - the control commands have not
@@ -28,12 +29,12 @@ IT, Linux, and systems infrastructure. More at
 
 ## More open source
 
-This project sits alongside other open-source work from the Hexaxia group at the
-[Hexaxia Labs GitHub organization](https://github.com/Hexaxia-Labs).
+This project sits alongside other open-source work from Uan Software at the
+[Uan Open Source GitHub organization](https://github.com/Uan-OpenSource).
 
 ## Contributing
 
 Corrections and improvements are welcome - especially real-world validation of the
 control commands against live 389DS deployments. See
-[CONTRIBUTING](https://github.com/Hexaxia-Labs/389ds-srg-baseline/blob/main/CONTRIBUTING.md)
+[CONTRIBUTING](https://github.com/Uan-OpenSource/389ds-srg-baseline/blob/main/CONTRIBUTING.md)
 and the [roadmap](roadmap.md).

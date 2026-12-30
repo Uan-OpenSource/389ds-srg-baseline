@@ -1,8 +1,8 @@
 # 389DS SRG Baseline
 
 ![Status: alpha](https://img.shields.io/badge/status-alpha%20%C2%B7%20draft-red)
-[![Version](https://img.shields.io/badge/version-v0.1.0--alpha-orange)](https://github.com/Hexaxia-Labs/389ds-srg-baseline/releases)
-[![CI](https://github.com/Hexaxia-Labs/389ds-srg-baseline/actions/workflows/ci.yml/badge.svg)](https://github.com/Hexaxia-Labs/389ds-srg-baseline/actions/workflows/ci.yml)
+[![Version](https://img.shields.io/badge/version-v0.1.0--alpha-orange)](https://github.com/Uan-OpenSource/389ds-srg-baseline/releases)
+[![CI](https://github.com/Uan-OpenSource/389ds-srg-baseline/actions/workflows/ci.yml/badge.svg)](https://github.com/Uan-OpenSource/389ds-srg-baseline/actions/workflows/ci.yml)
 [![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)](LICENSE)
 ![Controls: 43](https://img.shields.io/badge/controls-43-informational)
 ![Mapped: NIST 800-53 · DISA SRG](https://img.shields.io/badge/mapped-NIST%20800--53%20%C2%B7%20DISA%20SRG-blueviolet)
@@ -20,7 +20,7 @@
 A hardening guide and machine-consumable control catalog for
 [389 Directory Server](https://www.port389.org/).
 
-**Docs site:** https://hexaxia-labs.github.io/389ds-srg-baseline/
+**Docs site:** https://uan-opensource.github.io/389ds-srg-baseline/
 
 ## What this is
 
@@ -75,8 +75,8 @@ company doing managed IT, consulting, and security/compliance work. Hardening
 directory infrastructure like 389 Directory Server is part of that day job, and
 this baseline grew out of it.
 
-It is released as open source through **[Hexaxia Labs](https://github.com/Hexaxia-Labs)**,
-the shared GitHub home for open-source projects across the Hexaxia group.
+It is released as open source through **[Uan Software](https://uansoftware.com)**, on the
+[Uan Open Source](https://github.com/Uan-OpenSource) GitHub organization.
 
 Aaron has 20+ years of experience in IT, Linux, and systems infrastructure.
 More at [www.hexaxia.tech](https://www.hexaxia.tech).
