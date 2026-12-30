@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/Uan-OpenSource/389ds-srg-baseline/blob/main/schema/control.schema.json",
+  "$id": "https://uan-opensource.github.io/389ds-srg-baseline/control.schema.json",
   "title": "389DS Security Control",
   "type": "object",
   "required": [
