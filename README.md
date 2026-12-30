@@ -69,17 +69,11 @@ documentation before applying. Expect breaking changes.
 
 ## About
 
-389DS SRG Baseline is built and maintained by **Aaron Lamb**, founder of
-**[Hexaxia Technologies](https://www.hexaxia.tech)** - an infrastructure and services
-company doing managed IT, consulting, and security/compliance work. Hardening
-directory infrastructure like 389 Directory Server is part of that day job, and
-this baseline grew out of it.
-
-It is released as open source through **[Uan Software](https://uansoftware.com)**, on the
+389DS SRG Baseline is built and maintained by **Aaron Lamb** at
+**[Uan Software](https://uansoftware.com)**, and released as open source on the
 [Uan Open Source](https://github.com/Uan-OpenSource) GitHub organization.
 
 Aaron has 20+ years of experience in IT, Linux, and systems infrastructure.
-More at [www.hexaxia.tech](https://www.hexaxia.tech).
 
 ## License
 
