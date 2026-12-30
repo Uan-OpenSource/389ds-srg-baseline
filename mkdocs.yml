@@ -1,6 +1,5 @@
 site_name: 389DS SRG Baseline
 site_description: An SRG-aligned 389 Directory Server hardening baseline (alpha / draft - not production-ready)
-site_url: https://uan-opensource.github.io/389ds-srg-baseline/
 repo_url: https://github.com/Uan-OpenSource/389ds-srg-baseline
 repo_name: Uan-OpenSource/389ds-srg-baseline
 edit_uri: edit/main/docs/
